@@ -1,4 +1,4 @@
-1. Guilds
+1. Servers
 2. Channels
-3. Live Chat
-4. Messaging
+3. Messaging
+4. Live Chat
