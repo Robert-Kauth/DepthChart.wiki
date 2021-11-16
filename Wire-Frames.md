@@ -1,1 +1,1 @@
-Coming soon!
+# Splash Page
