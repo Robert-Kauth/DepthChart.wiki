@@ -1,1 +1,1 @@
-![Database Schema](https://fantasydepthchart.s3.us-west-1.amazonaws.com/DepthChart_dbSchema.png)
+![Database Schema](https://fantasydepthchart.s3.us-west-1.amazonaws.com/DepthChart.png)
